@@ -1,0 +1,11 @@
+{
+  "r2_score": 0.76017,
+  "mae": 21.9642,
+  "mse": 1254.1222,
+  "rmse": 35.4136,
+  "target_unit": "INR Lakhs",
+  "test_record_count": 2279,
+  "residual_mean": -0.1357,
+  "residual_std": 35.4133,
+  "evaluated_at_utc": "2026-12-17T09:27:54.322918+00:00"
+}

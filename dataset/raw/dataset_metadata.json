@@ -1,0 +1,24 @@
+{
+  "dataset_name": "Bengaluru House Price Dataset",
+  "preferred_kaggle_page": "https://www.kaggle.com/datasets/amitabhajoy/bengaluru-house-price-data",
+  "source_url": "https://www.kaggle.com/api/v1/datasets/download/amitabhajoy/bengaluru-house-price-data",
+  "license": "CC0: Public Domain (Kaggle: amitabhajoy/bengaluru-house-price-data)",
+  "download_date_utc": "2026-12-16T16:22:07.602815+00:00",
+  "file_path": "dataset/raw/Bengaluru_House_Data.csv",
+  "row_count": 13320,
+  "column_count": 9,
+  "columns": [
+    "area_type",
+    "availability",
+    "location",
+    "size",
+    "society",
+    "total_sqft",
+    "bath",
+    "balcony",
+    "price"
+  ],
+  "sha256": "7b3e1361fcb64348d49eeb83d1e976738dc64bc978536df3438cf7b36f601b28",
+  "historical_scope_note": "Historical Bengaluru residential property listings (price in INR Lakhs); not live property-market pricing.",
+  "acquisition_notes": "Downloaded directly from Kaggle."
+}

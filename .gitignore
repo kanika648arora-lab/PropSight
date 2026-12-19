@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter & notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary atomic staging files
+*.tmp
+
+# Uploaded custom datasets (optional user uploads)
+dataset/custom/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets & credentials
+.env
+*.pem
+*.key
+.streamlit/secrets.toml
